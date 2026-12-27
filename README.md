@@ -11,6 +11,12 @@ Der Installer ist nicht signiert. Windows zeigt deshalb möglicherweise „Der C
 
 BlockSim sucht bei jedem Start nach einer neueren Version und fragt, ob es sie installieren soll.
 
+## Benutzen
+
+**[Zur Anleitung](ANLEITUNG.md)**: das Fenster, ein erstes Beispiel, der erste eigene Regelkreis und alle wichtigen Tasten.
+
+![BlockSim mit einem Regelkreis](bilder/fenster.png)
+
 ## Entfernen
 
 „Einstellungen › Apps › BlockSim › Deinstallieren“. Eigene Modelle bleiben erhalten.
